@@ -26,9 +26,9 @@
 import PackageDescription
 
 let package = Package(name: "AlamofireImage",
-                      platforms: [.iOS(.v11),
+                      platforms: [.iOS(.v12),
                                   .macOS(.v10_13),
-                                  .tvOS(.v11),
+                                  .tvOS(.v12),
                                   .watchOS(.v4)],
                       products: [.library(name: "AlamofireImage", targets: ["AlamofireImage"])],
                       dependencies: [.package(url: "https://github.com/Alamofire/Alamofire.git",
